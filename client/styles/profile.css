@@ -1,0 +1,137 @@
+.profile-container {
+    width: min(100%, 48rem);
+    margin: 0 auto;
+    padding: 2rem;
+    color: #dbe3ff;
+    background: #1b1b2b;
+    border: 1px solid #343b5c;
+    border-radius: 0.5rem;
+    box-shadow: 0 8px 24px rgb(0 0 0 / 18%);
+}
+
+.profile-intro {
+    margin-bottom: 1.5rem;
+}
+
+.profile-intro h1,
+.profile-details h2,
+.profile-section h2 {
+    margin: 0 0 0.5rem;
+    color: #f4f6ff;
+}
+
+.profile-intro p {
+    margin: 0;
+    color: #aab7d8;
+    line-height: 1.5;
+}
+
+.profile-message {
+    margin: 0 0 1rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid;
+    border-radius: 0.3rem;
+}
+
+.profile-message--error {
+    color: #ffb4bd;
+    background: rgb(180 46 68 / 18%);
+    border-color: #a84459;
+}
+
+.profile-message--success {
+    color: #8aefb9;
+    background: rgb(43 155 96 / 16%);
+    border-color: #3d9b6d;
+}
+
+.profile-details,
+.profile-section {
+    margin-top: 1.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid #343b5c;
+}
+
+.profile-details dl {
+    display: grid;
+    gap: 0.85rem;
+    margin: 1rem 0 0;
+}
+
+.profile-details dl div {
+    display: grid;
+    grid-template-columns: 8rem minmax(0, 1fr);
+    gap: 1rem;
+}
+
+.profile-details dt {
+    color: #aab7d8;
+    font-weight: 700;
+}
+
+.profile-details dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.profile-form {
+    display: grid;
+    gap: 0.65rem;
+    margin-top: 1rem;
+}
+
+.profile-form label {
+    color: #dbe3ff;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.profile-form input:not([type="hidden"]) {
+    width: 100%;
+    margin-bottom: 0.4rem;
+    padding: 0.75rem 0.85rem;
+    color: #f4f6ff;
+    background: #191927;
+    border: 1px solid #536da8;
+    border-radius: 0.3rem;
+}
+
+.profile-form input:focus {
+    border-color: #a9c2ff;
+    outline: 3px solid rgb(130 168 255 / 18%);
+}
+
+.profile-form button {
+    justify-self: start;
+    margin-top: 0.25rem;
+}
+
+.profile-form .profile-delete-button {
+    padding: 0.75rem 1rem;
+    color: #fff;
+    background: #b42335;
+    border: 1px solid #d64555;
+    border-radius: 0.3rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.profile-form .profile-delete-button:hover {
+    background: #981b2b;
+}
+
+.profile-form .profile-delete-button:focus-visible {
+    outline: 3px solid rgb(255 126 142 / 35%);
+    outline-offset: 2px;
+}
+
+@media (max-width: 520px) {
+    .profile-container {
+        padding: 1.25rem;
+    }
+
+    .profile-details dl div {
+        grid-template-columns: 1fr;
+        gap: 0.25rem;
+    }
+}

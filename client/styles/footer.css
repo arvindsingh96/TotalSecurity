@@ -1,0 +1,23 @@
+.site-footer {
+    padding: 2.25rem 2rem 1.25rem;
+    color: #aab7d8;
+    background: #10101b;
+    border-top: 1px solid #303653;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.footer-brand h2 {
+    margin: 0 0 0.6rem;
+    color: #f4f6ff;
+    font-size: 1.1rem;
+}
+
+.footer-brand p {
+    max-width: 36rem;
+    margin: 0;
+    line-height: 1.6;
+}

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="686.4pt" height="376.8pt" viewBox="0 0 686.4 376.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-06T18:26:09.146294</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 376.8 
+L 686.4 376.8 
+L 686.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 189.2 336.38 
+L 497.2 336.38 
+L 497.2 52.5 
+L 189.2 52.5 
+z
+" clip-path="url(#pc1af57d82d)" style="fill: #ffffff; stroke: #17395c; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 189.2 95.988 
+L 497.2 95.988 
+L 497.2 52.5 
+L 189.2 52.5 
+z
+" clip-path="url(#pc1af57d82d)" style="fill: #17395c; stroke: #17395c; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 189.2 158.804 
+L 497.2 158.804 
+" clip-path="url(#pc1af57d82d)" style="fill: none; stroke: #d9e1e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 189.2 204.708 
+L 497.2 204.708 
+" clip-path="url(#pc1af57d82d)" style="fill: none; stroke: #d9e1e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 189.2 250.612 
+L 497.2 250.612 
+" clip-path="url(#pc1af57d82d)" style="fill: none; stroke: #d9e1e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 189.2 296.516 
+L 497.2 296.516 
+" clip-path="url(#pc1af57d82d)" style="fill: none; stroke: #d9e1e9; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="343.2" y="78.107125" transform="rotate(-0 343.2 78.107125)">USERS</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1599b7" x="208.8" y="144.375437" transform="rotate(-0 208.8 144.375437)">PK</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #202b36" x="245.2" y="144.651375" transform="rotate(-0 245.2 144.651375)">id</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526271" x="340.4" y="144.375437" transform="rotate(-0 340.4 144.375437)">INTEGER  ·  AUTOINCREMENT</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #202b36" x="245.2" y="190.555375" transform="rotate(-0 245.2 190.555375)">name</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526271" x="340.4" y="190.279437" transform="rotate(-0 340.4 190.279437)">TEXT  ·  NOT NULL</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1599b7" x="208.8" y="236.183437" transform="rotate(-0 208.8 236.183437)">UQ</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #202b36" x="245.2" y="236.459375" transform="rotate(-0 245.2 236.459375)">email</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526271" x="340.4" y="236.183437" transform="rotate(-0 340.4 236.183437)">TEXT  ·  NOT NULL  ·  UNIQUE</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #202b36" x="245.2" y="282.224312" transform="rotate(-0 245.2 282.224312)">password_hash</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526271" x="340.4" y="282.087437" transform="rotate(-0 340.4 282.087437)">TEXT  ·  NOT NULL</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526271" x="343.2" y="357.52" transform="rotate(-0 343.2 357.52)">No other tables or foreign-key relationships were found.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc1af57d82d">
+   <rect x="7.2" y="7.2" width="672" height="362.4"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="866.4pt" height="420pt" viewBox="0 0 866.4 420" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-06T18:26:10.976041</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 420 
+L 866.4 420 
+L 866.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 27.79 205.268 
+L 146.36 205.268 
+Q 154.88 205.268 154.88 197.156 
+L 154.88 124.824 
+Q 154.88 116.712 146.36 116.712 
+L 27.79 116.712 
+Q 19.27 116.712 19.27 124.824 
+L 19.27 197.156 
+Q 19.27 205.268 27.79 205.268 
+z
+" clip-path="url(#p8e863e7119)" style="fill: #eaf2f8; stroke: #285b86; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 198.19 205.268 
+L 316.76 205.268 
+Q 325.28 205.268 325.28 197.156 
+L 325.28 124.824 
+Q 325.28 116.712 316.76 116.712 
+L 198.19 116.712 
+Q 189.67 116.712 189.67 124.824 
+L 189.67 197.156 
+Q 189.67 205.268 198.19 205.268 
+z
+" clip-path="url(#p8e863e7119)" style="fill: #eaf2f8; stroke: #285b86; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 368.59 205.268 
+L 487.16 205.268 
+Q 495.68 205.268 495.68 197.156 
+L 495.68 124.824 
+Q 495.68 116.712 487.16 116.712 
+L 368.59 116.712 
+Q 360.07 116.712 360.07 124.824 
+L 360.07 197.156 
+Q 360.07 205.268 368.59 205.268 
+z
+" clip-path="url(#p8e863e7119)" style="fill: #eaf2f8; stroke: #285b86; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 538.99 205.268 
+L 657.56 205.268 
+Q 666.08 205.268 666.08 197.156 
+L 666.08 124.824 
+Q 666.08 116.712 657.56 116.712 
+L 538.99 116.712 
+Q 530.47 116.712 530.47 124.824 
+L 530.47 197.156 
+Q 530.47 205.268 538.99 205.268 
+z
+" clip-path="url(#p8e863e7119)" style="fill: #eaf2f8; stroke: #285b86; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 709.39 205.268 
+L 827.96 205.268 
+Q 836.48 205.268 836.48 197.156 
+L 836.48 124.824 
+Q 836.48 116.712 827.96 116.712 
+L 709.39 116.712 
+Q 700.87 116.712 700.87 124.824 
+L 700.87 197.156 
+Q 700.87 205.268 709.39 205.268 
+z
+" clip-path="url(#p8e863e7119)" style="fill: #eaf2f8; stroke: #285b86; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 521.24 360.748 
+L 682.41 360.748 
+Q 690.93 360.748 690.93 352.636 
+L 690.93 287.064 
+Q 690.93 278.952 682.41 278.952 
+L 521.24 278.952 
+Q 512.72 278.952 512.72 287.064 
+L 512.72 352.636 
+Q 512.72 360.748 521.24 360.748 
+z
+" clip-path="url(#p8e863e7119)" style="fill: #f4f7fa; stroke: #285b86; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 720.04 360.748 
+L 845.71 360.748 
+Q 854.23 360.748 854.23 352.636 
+L 854.23 287.064 
+Q 854.23 278.952 845.71 278.952 
+L 720.04 278.952 
+Q 711.52 278.952 711.52 287.064 
+L 711.52 352.636 
+Q 711.52 360.748 720.04 360.748 
+z
+" clip-path="url(#p8e863e7119)" style="fill: #f4f7fa; stroke: #285b86; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17395c" x="87.075" y="152.554681" transform="rotate(-0 87.075 152.554681)">Register</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526271" x="87.075" y="178.607531" transform="rotate(-0 87.075 178.607531)">Input checks</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17395c" x="257.475" y="152.589837" transform="rotate(-0 257.475 152.589837)">OTP</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526271" x="257.475" y="178.607531" transform="rotate(-0 257.475 178.607531)">6 digits · 5 min</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17395c" x="427.875" y="152.554681" transform="rotate(-0 427.875 152.554681)">Login</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526271" x="427.875" y="178.607531" transform="rotate(-0 427.875 178.607531)">Session</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17395c" x="598.275" y="152.589837" transform="rotate(-0 598.275 152.589837)">Select module</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526271" x="598.275" y="178.607531" transform="rotate(-0 598.275 178.607531)">Tool or profile</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17395c" x="768.675" y="152.589837" transform="rotate(-0 768.675 152.589837)">View result</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526271" x="768.675" y="178.607531" transform="rotate(-0 768.675 178.607531)">Rendered response</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 156.167742 161.328 
+Q 171.918956 161.328 185.881316 161.328 
+" style="fill: none; stroke: #1599b7; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 181.881316 159.328 
+L 185.881316 161.328 
+L 181.881316 163.328 
+z
+" style="fill: #1599b7; stroke: #1599b7; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 326.567742 161.328 
+Q 342.318956 161.328 356.281316 161.328 
+" style="fill: none; stroke: #1599b7; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 352.281316 159.328 
+L 356.281316 161.328 
+L 352.281316 163.328 
+z
+" style="fill: #1599b7; stroke: #1599b7; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 496.967742 161.328 
+Q 512.718956 161.328 526.681316 161.328 
+" style="fill: none; stroke: #1599b7; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 522.681316 159.328 
+L 526.681316 161.328 
+L 522.681316 163.328 
+z
+" style="fill: #1599b7; stroke: #1599b7; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 667.367742 161.328 
+Q 683.118956 161.328 697.081316 161.328 
+" style="fill: none; stroke: #1599b7; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 693.081316 159.328 
+L 697.081316 161.328 
+L 693.081316 163.328 
+z
+" style="fill: #1599b7; stroke: #1599b7; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17395c" x="601.825" y="312.396237" transform="rotate(-0 601.825 312.396237)">Profile path</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526271" x="601.825" y="336.115531" transform="rotate(-0 601.825 336.115531)">Email / password / delete</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 597.92 206.592769 
+Q 597.92 241.097412 597.92 273.8132 
+" style="fill: none; stroke: #1599b7; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 599.92 269.8132 
+L 597.92 273.8132 
+L 595.92 269.8132 
+z
+" style="fill: #1599b7; stroke: #1599b7; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <g id="patch_14">
+     <path d="M 580.0475 245.92725 
+L 615.7925 245.92725 
+L 615.7925 236.26475 
+L 580.0475 236.26475 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526271" x="597.92" y="243.3035" transform="rotate(-0 597.92 243.3035)">Optional</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17395c" x="782.875" y="312.396237" transform="rotate(-0 782.875 312.396237)">External results</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526271" x="782.875" y="336.115531" transform="rotate(-0 782.875 336.115531)">VT / XON</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 767.189261 206.574944 
+Q 772.225134 241.096919 777.002792 273.848773 
+" style="fill: none; stroke: #1599b7; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 778.404459 269.601971 
+L 777.002792 273.848773 
+L 774.446351 270.179358 
+z
+" style="fill: #1599b7; stroke: #1599b7; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <g id="patch_16">
+     <path d="M 742.713125 245.92725 
+L 801.736875 245.92725 
+L 801.736875 236.26475 
+L 742.713125 236.26475 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526271" x="772.225" y="243.3035" transform="rotate(-0 772.225 243.3035)">where needed</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8e863e7119">
+   <rect x="7.2" y="7.2" width="852" height="405.6"/>
+  </clipPath>
+ </defs>
+</svg>

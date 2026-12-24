@@ -1,0 +1,79 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem;
+    width: min(100% - 4rem, 860px);
+    margin: 1.5rem auto 0;
+    border-bottom: 1px solid #3c4568;
+}
+
+.navbar__link {
+    position: relative;
+    display: grid;
+    min-height: 3.5rem;
+    flex: 1 0 auto;
+    place-items: center;
+    padding: 0.75rem 1rem;
+    color: #b8c7f2;
+    border-radius: 0.35rem 0.35rem 0 0;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-decoration: none;
+    text-align: center;
+    text-transform: uppercase;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.navbar__link:hover,
+.navbar__link:focus-visible {
+    color: #f4f6ff;
+    background: #202d4d;
+    outline: none;
+}
+
+.navbar__link:focus-visible {
+    box-shadow: inset 0 0 0 2px #82a8ff;
+}
+
+.navbar__link::after {
+    position: absolute;
+    right: 0.75rem;
+    bottom: 0;
+    left: 0.75rem;
+    height: 3px;
+    background: #82a8ff;
+    border-radius: 999px 999px 0 0;
+    content: "";
+    transform: scaleX(0);
+    transition: transform 0.2s ease;
+}
+
+.navbar__link:hover::after,
+.navbar__link:focus-visible::after,
+.navbar__link--active::after {
+    transform: scaleX(1);
+}
+
+.navbar__link--active {
+    color: #f4f6ff;
+    background: #202d4d;
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        justify-content: flex-start;
+        width: calc(100% - 2rem);
+        overflow-x: auto;
+        overscroll-behavior-x: contain;
+        scrollbar-color: #536da8 #151522;
+    }
+
+    .navbar__link {
+        min-height: 3.25rem;
+        flex: 0 0 auto;
+        padding: 0.7rem 0.85rem;
+        font-size: 0.72rem;
+    }
+}

@@ -1,0 +1,167 @@
+.emailchecker-container {
+    width: min(100%, 40rem);
+    margin: 0 auto;
+    padding: 2rem;
+    color: #dbe3ff;
+    background: #1b1b2b;
+    border: 1px solid #343b5c;
+    border-radius: 0.5rem;
+    box-shadow: 0 8px 24px rgb(0 0 0 / 18%);
+}
+
+.emailchecker-intro {
+    margin-bottom: 1.75rem;
+}
+
+.emailchecker-intro h1 {
+    margin: 0 0 0.55rem;
+    color: #f4f6ff;
+    font-size: 1.8rem;
+}
+
+.emailchecker-intro p {
+    margin: 0;
+    color: #aab7d8;
+    line-height: 1.5;
+}
+
+.emailchecker-field {
+    display: grid;
+    gap: 0.5rem;
+}
+
+.emailchecker-field label {
+    color: #dbe3ff;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.emailchecker-field input {
+    width: 100%;
+    padding: 0.75rem 0.85rem;
+    color: #f4f6ff;
+    background: #191927;
+    border: 1px solid #536da8;
+    border-radius: 0.3rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.emailchecker-field input:focus {
+    border-color: #a9c2ff;
+    outline: 3px solid rgb(130 168 255 / 18%);
+    outline-offset: 1px;
+}
+
+.emailchecker-form button {
+    margin-top: 0.25rem;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.emailchecker-form button:hover {
+    transform: translateY(-1px);
+}
+
+.emailchecker-results {
+    margin-top: 1.75rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #343b5c;
+}
+
+.emailchecker-message {
+    margin: 0 0 1rem;
+    padding: 0.85rem 1rem;
+    border: 1px solid;
+    border-radius: 0.35rem;
+}
+
+.emailchecker-message--error {
+    color: #ffb4bd;
+    background: rgb(180 46 68 / 18%);
+    border-color: #a84459;
+}
+
+.emailchecker-results__heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.emailchecker-results h2 {
+    margin: 0;
+    color: #f4f6ff;
+    font-size: 1.3rem;
+}
+
+.emailchecker-results__badge {
+    flex: 0 0 auto;
+    padding: 0.35rem 0.65rem;
+    color: #ffd88f;
+    background: rgb(190 128 30 / 16%);
+    border: 1px solid #b48132;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.emailchecker-results__summary,
+.emailchecker-results > p {
+    margin: 0.5rem 0 1rem;
+    color: #aab7d8;
+    line-height: 1.5;
+}
+
+.emailchecker-results__list {
+    display: grid;
+    gap: 0.65rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: breach;
+}
+
+.emailchecker-results__list li {
+    position: relative;
+    min-width: 0;
+    padding: 0.75rem 0.85rem 0.75rem 2.8rem;
+    overflow-wrap: anywhere;
+    color: #dbe3ff;
+    background: #151522;
+    border: 1px solid #3c4568;
+    border-radius: 0.35rem;
+    counter-increment: breach;
+}
+
+.emailchecker-results__list li::before {
+    position: absolute;
+    top: 50%;
+    left: 0.8rem;
+    display: grid;
+    width: 1.35rem;
+    height: 1.35rem;
+    color: #151522;
+    background: #82a8ff;
+    border-radius: 50%;
+    content: counter(breach);
+    font-size: 0.75rem;
+    font-weight: 700;
+    place-items: center;
+    transform: translateY(-50%);
+}
+
+@media (max-width: 600px) {
+    .emailchecker-container {
+        padding: 1.25rem;
+    }
+
+    .emailchecker-intro h1 {
+        font-size: 1.55rem;
+    }
+
+    .emailchecker-results__heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.65rem;
+    }
+}

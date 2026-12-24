@@ -1,0 +1,89 @@
+.login-container {
+    width: min(100%, 40rem);
+    margin: 0 auto;
+    padding: 2rem;
+    color: #dbe3ff;
+    background: #1b1b2b;
+    border: 1px solid #343b5c;
+    border-radius: 0.5rem;
+    box-shadow: 0 8px 24px rgb(0 0 0 / 18%);
+}
+
+.login-intro {
+    margin-bottom: 1.5rem;
+}
+
+.login-intro h1 {
+    margin: 0 0 0.5rem;
+    color: #f4f6ff;
+    font-size: 1.8rem;
+}
+
+.login-intro p,
+.login-register-prompt {
+    margin: 0;
+    color: #aab7d8;
+    line-height: 1.5;
+}
+
+.login-message {
+    margin: 0 0 1rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid;
+    border-radius: 0.3rem;
+}
+
+.login-message--error {
+    color: #ffb4bd;
+    background: rgb(180 46 68 / 18%);
+    border-color: #a84459;
+}
+
+.login-message--success {
+    color: #8aefb9;
+    background: rgb(43 155 96 / 16%);
+    border-color: #3d9b6d;
+}
+
+.login-form {
+    gap: 1rem;
+}
+
+.login-field {
+    display: grid;
+    gap: 0.45rem;
+}
+
+.login-field label {
+    color: #dbe3ff;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.login-field input {
+    width: 100%;
+    padding: 0.75rem 0.85rem;
+    color: #f4f6ff;
+    background: #191927;
+    border: 1px solid #536da8;
+    border-radius: 0.3rem;
+}
+
+.login-field input:focus {
+    border-color: #a9c2ff;
+    outline: 3px solid rgb(130 168 255 / 18%);
+}
+
+.login-form button {
+    margin-top: 0.25rem;
+}
+
+.login-register-prompt {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+}
+
+.login-register-prompt a {
+    color: #a9c2ff;
+    font-weight: 700;
+}

@@ -1,0 +1,126 @@
+.strength-container {
+    padding: 1.25rem 2rem;
+    color: #dbe3ff;
+    background: #1b1b2b;
+    border: 1px solid #343b5c;
+    border-radius: 0.5rem;
+    box-shadow: 0 8px 24px rgb(0 0 0 / 18%);
+}
+
+.strength-intro {
+    max-width: 42rem;
+    margin-bottom: 1rem;
+}
+
+.strength-intro h1 {
+    margin: 0 0 0.4rem;
+    color: #f4f6ff;
+    font-size: 1.75rem;
+}
+
+.strength-intro p {
+    margin: 0;
+    color: #aab7d8;
+    line-height: 1.6;
+}
+
+.strength-form {
+    max-width: 42rem;
+    gap: 0.55rem;
+}
+
+.strength-form > label {
+    display: block;
+    margin-bottom: 0.45rem;
+    color: #dbe3ff;
+    font-weight: 700;
+}
+
+.password-input input {
+    color: #f4f6ff;
+    background: #151522;
+    border-color: #536da8;
+}
+
+.password-input input:focus {
+    border-color: #82a8ff;
+    outline: 3px solid rgb(130 168 255 / 18%);
+}
+
+.check-button {
+    margin-top: 0.25rem;
+}
+
+.strength-result {
+    max-width: 42rem;
+    margin-top: 1rem;
+    padding-top: 0.85rem;
+    border-top: 1px solid #343b5c;
+}
+
+.result-heading h2 {
+    margin: 0;
+    font-size: 1.3rem;
+}
+
+.strength-meter {
+    height: 0.6rem;
+    margin: 0.6rem 0 0.8rem;
+    overflow: hidden;
+    background: #303653;
+    border-radius: 999px;
+}
+
+.strength-meter span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    transition: width 0.2s ease;
+}
+
+.weak {
+    color: #ff8d9b;
+}
+
+.strength-meter .weak {
+    background: #e05a6b;
+}
+
+.medium {
+    color: #ffd27d;
+}
+
+.strength-meter .medium {
+    background: #d99a35;
+}
+
+.strong {
+    color: #77e0ae;
+}
+
+.strength-meter .strong {
+    background: #39b878;
+}
+
+.requirements {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0.5rem;
+}
+
+.requirements p {
+    margin: 0;
+    padding: 0.5rem 0.6rem;
+    background: #151522;
+    border: 1px solid #343b5c;
+    border-radius: 0.35rem;
+    font-size: 0.9rem;
+}
+
+.valid {
+    color: #77e0ae;
+}
+
+.invalid {
+    color: #ff8d9b;
+}

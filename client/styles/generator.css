@@ -1,0 +1,94 @@
+.generator-container {
+    display: flex;
+    flex-direction: column;
+    padding: clamp(1.5rem, 4vw, 3rem);
+    color: #dbe3ff;
+    background: #1b1b2b;
+    border: 1px solid #343b5c;
+    border-radius: 0.5rem;
+    box-shadow: 0 8px 24px rgb(0 0 0 / 18%);
+}
+
+.generator-container h1 {
+    order: 0;
+    margin: 0 0 1.75rem;
+    color: #f4f6ff;
+    font-size: 2rem;
+}
+
+.generator-container form {
+    display: flex;
+    flex-direction: column;
+    order: 2;
+    max-width: 48rem;
+    gap: 0.75rem;
+}
+
+.generator-container label {
+    color: #dbe3ff;
+    font-weight: 600;
+}
+
+.generator-container form > br {
+    display: none;
+}
+
+.requirements-label {
+    margin: 1.5rem 0 0.5rem;
+    color: #dbe3ff;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.requirements-options {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: nowrap;
+}
+
+.length-option {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-right: 0.5rem;
+}
+
+.length-option label {
+    font-weight: 600;
+}
+
+.length-option input {
+    width: 4.5rem;
+    padding: 0.55rem;
+}
+
+.requirements-options label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 400;
+    white-space: nowrap;
+}
+
+.password-result {
+    order: 1;
+    max-width: 48rem;
+    margin: 0 0 1.75rem;
+    padding: 1.25rem;
+    background: #151522;
+    border: 1px solid #536da8;
+    border-radius: 0.4rem;
+}
+
+.password-result h3 {
+    margin: 0 0 0.75rem;
+    color: #f4f6ff;
+    font-size: 1rem;
+}
+
+.password-output {
+    width: 100%;
+}
